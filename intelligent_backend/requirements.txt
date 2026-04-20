@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+openai
+faiss-cpu
+numpy
+redis
+asyncio
+pytest
+psutil
+python-multipart
+python-dotenv
